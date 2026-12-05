@@ -17,7 +17,7 @@ def seed_codes():
     return [s[i:i + 3] for i in range(0, len(s) - len(s) % 3, 3)]
 
 
-RULES = [(200, 5), (300, 9), (400, 11), (None, 11)]   # None = ponad ostatni próg (bez górnej granicy)
+RULES = [(200, 1), (300, 3), (400, 5), (None, 7)]   # None = ponad ostatni próg (bez górnej granicy)
 MIN_CYC = 100
 MARGIN = 1          # w puli też modele o 1 BUST ponad limit (mogą wejść z nowymi kodami); appka filtruje ściśle
 

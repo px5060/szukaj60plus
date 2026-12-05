@@ -7,7 +7,7 @@ Adres: **https://px5060.github.io/szukaj60plus/**
 
 - **Kody** są wspólne z T60 RAZEM (ta sama domena, klucz `t60razem_v1_added`): kod wpisany tu widać w RAZEM i odwrotnie.
   Import pliku eksportu z RAZEM: zakładka SZUKAJ → Import kodów.
-- **GRA**: modele w kryteriach (do 200 cykli max 5 BUST, do 300 max 9, do 400 max 11, ponad 400 max 11) na krokach
+- **GRA**: modele w kryteriach (do 200 cykli max 1 BUST, do 300 max 3, do 400 max 5, ponad 400 max 7) na krokach
   64 / 128 / 256 zł, w grupach wg liczby cykli; modele ponad 400 cykli (złota obwódka) tylko gdy są na kroku gry.
 - **TABELA**: wybrany model naniesiony na ciąg kodów (STEP, TRIGGER, zakład, WIN / BUST) + statystyki
   (ostatni BUST, 2 BUST-y pod rząd, …) i przycisk **Gram ten model** → MOJE GRY (prowadzenie do WIN albo kroku 8).
